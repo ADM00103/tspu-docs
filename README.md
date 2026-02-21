@@ -1,3 +1,5 @@
+# ТСПУ: Технические средства противодействия угрозам
+
 <h1 align="center">Hi 👋, I'm Victor Dunaev Adm</h1>
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?lines=Hi+%F0%9F%91%8B%2C+I'm+Victor+Dunaev+Adm)](https://git.io/typing-svg)
@@ -13,24 +15,12 @@
 
 - 🌱 I’m currently learning: web development and system administrator
 
-- 📝 I regularly write articles on: [ https://t.me/NETSTALKER_RU ]
+- 📝 I regularly write articles on: [ https://t.me/id_adm00103 ]
 
 - 💬 Ask me about: Ethical Hacking, PHP, Youtube, Games, System Administrator
 
-- 📫 How to reach me: [ https://t.me/MAD101_bot ]
+- 📫 How to reach me: [ https://t.me/id_adm00103 ]
 
-📈 NEWS :
-• https://vk.com/id_adm00103  — VK 🎈
-• http://t.me/id_adm00103 — ЛИЧНЫЙ TELEGRAM ⚡️ 
-• https://t.me/NETSTALKER_RU — FREE КАНАЛ 🔥 
-• http://vk.com/mebru — МОЯ ГРУППА VK 💜 
-• http://youtube.com/adm00103  ❤️
-• https://t.me/chattelegram101 — Беседа TG 🇷🇺
-• https://discord.gg/qWZZBbwNfd   — Discord 🧩
-• vk.cc/c37dn7 — Беседа 🎈
-
-
-```
 
 <center>
   <h1>
