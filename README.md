@@ -10,16 +10,7 @@
 
 <h3 align="center">Ethical Hacker | Assistant at Security | Web Developer </h3>
 
-```yaml
-- 🔭 I’m currently working on: ADM
 
-- 🌱 I’m currently learning: web development and system administrator
-
-- 📝 I regularly write articles on: [ https://t.me/id_adm00103 ]
-
-- 💬 Ask me about: Ethical Hacking, PHP, Youtube, Games, System Administrator
-
-- 📫 How to reach me: [ https://t.me/id_adm00103 ]
 
 
 <center>
