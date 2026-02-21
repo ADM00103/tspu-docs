@@ -1,5 +1,6 @@
 # ТСПУ: Технические средства противодействия угрозам
 
+
 <h1 align="center">Hi 👋, I'm Victor Dunaev Adm</h1>
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?lines=Hi+%F0%9F%91%8B%2C+I'm+Victor+Dunaev+Adm)](https://git.io/typing-svg)
@@ -10,24 +11,27 @@
 
 <h3 align="center">Ethical Hacker | Assistant at Security | Web Developer </h3>
 
+```yaml
+- 🔭 I’m currently working on: ADM
+
+- 🌱 I’m currently learning: web development and system administrator
+
+- 📝 I regularly write articles on: [ https://t.me/id_adm00103 ]
+
+- 💬 Ask me about: Ethical Hacking, PHP, Youtube, Games, System Administrator
+
+- 📫 How to reach me: [ https://t.me/id_adm00103 ]
+
+📈 NEWS :
+• https://vk.com/id_adm00103  — VK 🎈
+• http://t.me/id_adm00103 — ЛИЧНЫЙ TELEGRAM ⚡️ 
+• http://vk.com/mebru — МОЯ ГРУППА VK 💜 
+• http://youtube.com/adm00103  ❤️
 
 
 
-<center>
-  <h1>
-    🎯 Weekly Fuck The Code
-<ul id="navbar">
-  <li><a href="https://t.me/adm00103"> 🍏 About me 🍏 </a></li>
-  <li><a href="https://t.me/id_adm00103"> 🧩 My Telegram 🧩 </a></li>
-  <li><a href="https://t.me/NETSTALKER_RU"> 💻 Hacking Telegram 💻 </a></li>
-  <li><a href="https://t.me/MAD101_bot"> 💌 Contact with me 💌 </a></li>
-  <li><a href="https://vk.com/id_adm00103"> 🍏 My Vk 🍏 </a></li>
-  
+```
 
-  
-</ul>
-  </h1>
-</center>
 
 
 # ТСПУ: Технические средства противодействия угрозам
